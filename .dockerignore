@@ -1,0 +1,33 @@
+# Secrets
+
+.env.example
+
+# VCS / tooling
+.git
+.gitignore
+.claude/
+
+# Python bytecode / caches (any depth)
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# Virtualenvs
+hrrenv/
+hrenv/
+genenv/
+.venv/
+venv/
+.venv_eval/
+
+# Not needed in the image
+docs/
+results/
+*.md
+langgraph.json
+models/
+hr-rag.json
+.env
+deploy.env.yaml
+/secrets/gcp.json
+.idea
