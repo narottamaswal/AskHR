@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+deploy.env.yaml
+/secrets/gcp.json
+gcp.json
+.idea
