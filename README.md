@@ -1,6 +1,9 @@
-# HR Policy Assistant
+# AskHR- HR Policy Assistant
 
 This project is a chat assistant that answers questions about company HR policies, such as leave, work from home, holidays, and notice periods.
+
+## Live Deployement Link
+https://hr-assistant-641815047111.us-central1.run.app/
 
 ## How it works
 
